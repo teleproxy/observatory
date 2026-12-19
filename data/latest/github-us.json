@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-18T23:40:12Z",
+  "timestamp": "2026-12-19T05:02:45Z",
   "probe_id": "github-us",
   "region": "\ud83c\uddfa\ud83c\uddf8 US (GitHub Actions)",
   "direct": {
     "dc1": {
       "status": "ok",
-      "latency_ms": 37
+      "latency_ms": 49
     },
     "dc2": {
       "status": "ok",
-      "latency_ms": 117
+      "latency_ms": 116
     },
     "dc3": {
       "status": "ok",
-      "latency_ms": 40
+      "latency_ms": 48
     },
     "dc4": {
       "status": "ok",
-      "latency_ms": 117
+      "latency_ms": 113
     },
     "dc5": {
       "status": "ok",
@@ -31,9 +31,9 @@
       "connected": true,
       "authenticated": true,
       "get_me": true,
-      "connect_ms": 5345,
-      "auth_ms": 1470,
-      "total_ms": 7173,
+      "connect_ms": 6026,
+      "auth_ms": 1455,
+      "total_ms": 7843,
       "error": null
     }
   ]
