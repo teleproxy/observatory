@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-28T08:02:36Z",
+  "timestamp": "2026-12-28T18:58:03Z",
   "probe_id": "github-us",
   "region": "\ud83c\uddfa\ud83c\uddf8 US (GitHub Actions)",
   "direct": {
     "dc1": {
       "status": "ok",
-      "latency_ms": 23
+      "latency_ms": 85
     },
     "dc2": {
       "status": "ok",
-      "latency_ms": 80
+      "latency_ms": 165
     },
     "dc3": {
       "status": "ok",
-      "latency_ms": 43
+      "latency_ms": 84
     },
     "dc4": {
       "status": "ok",
-      "latency_ms": 81
+      "latency_ms": 164
     },
     "dc5": {
       "status": "ok",
-      "latency_ms": 220
+      "latency_ms": 163
     }
   },
   "target": "\ud83c\uddf8\ud83c\uddec Singapore VPS",
@@ -31,9 +31,9 @@
       "connected": true,
       "authenticated": true,
       "get_me": true,
-      "connect_ms": 6270,
-      "auth_ms": 1935,
-      "total_ms": 8773,
+      "connect_ms": 5379,
+      "auth_ms": 1365,
+      "total_ms": 7078,
       "error": null
     }
   ]
