@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T22:02:14Z",
+  "timestamp": "2026-12-31T02:36:36Z",
   "probe_id": "russia",
   "region": "\ud83c\uddf7\ud83c\uddfa Russia (Moscow VPS)",
   "direct": {
@@ -15,7 +15,7 @@
     },
     "dc3": {
       "status": "fail",
-      "latency_ms": 5006,
+      "latency_ms": 5005,
       "error": "timed out"
     },
     "dc4": {
@@ -38,7 +38,7 @@
       "get_me": false,
       "connect_ms": null,
       "auth_ms": null,
-      "total_ms": 30009,
+      "total_ms": 30005,
       "error": "timeout"
     }
   ]
